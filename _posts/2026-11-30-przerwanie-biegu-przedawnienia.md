@@ -3,7 +3,7 @@ title: "Przerwanie biegu przedawnienia"
 date: 2026-11-30
 lang: pl
 tag: prawo-cywilne
-lang_alt: 
+lang_alt: /en/aktualnosci/2026/11/30/interruption-of-the-limitation-period/
 summary: "Metody i skutki przerwania biegu przedawnienia"
 ---
 
