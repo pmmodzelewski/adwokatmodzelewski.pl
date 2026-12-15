@@ -3,7 +3,7 @@ title: "Potrzeby Sił Zbrojnych"
 date: 2026-12-15
 lang: pl
 tag: sluzby-mundurowe
-lang_alt: 
+lang_alt: /en/aktualnosci/2026/12/15/needs-of-the-armed-forces/
 summary: "Główne kryterium decyzji kadrowych w Siłach Zbrojnych"
 ---
 
