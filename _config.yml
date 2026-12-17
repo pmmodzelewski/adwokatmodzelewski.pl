@@ -18,6 +18,7 @@ markdown: kommonmark
 # jekyll-sitemap: generuje sitemap.xml automatycznie pod /sitemap.xml
 plugins:
   - jekyll-sitemap
+  - jekyll-redirect-from
 
 # ----- Co Jekyll ma ignorowac (nie kopiowac do output) -----
 exclude:

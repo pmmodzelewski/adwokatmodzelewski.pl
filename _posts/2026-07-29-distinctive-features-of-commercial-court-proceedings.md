@@ -6,6 +6,8 @@ tag: prawo-cywilne
 summary: "An overview of the significant restrictions to which the parties are subject in commercial court proceedings"
 permalink: /en/aktualnosci/2026/07/29/distinctive-features-of-commercial-court-proceedings/
 lang_alt: /aktualnosci/2026/07/29/specyfika-postępowania-w-sprawach-gospodarczych/
+redirect_from:
+  - /en/aktualnosci/2026/06/17/distinctive-features-of-commercial-proceedings/
 ---
 
 **The Code of Civil Procedure provides for a number of separate proceedings.**
