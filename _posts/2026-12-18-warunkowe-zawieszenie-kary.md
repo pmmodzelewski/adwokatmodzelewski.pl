@@ -3,7 +3,7 @@ title: "Poddanie sprawcy próbie cz. 2 - warunkowe zawieszenie wykonania kary"
 date: 2026-12-18
 lang: pl
 tag: prawo-karne
-lang_alt: 
+lang_alt: /en/aktualnosci/2026/12/18/placing-offender-on-probation-part-2-suspended-sentence/
 summary: "Kolejna część wpisów o instytucjach polegających na poddaniu sprawcy próbie"
 ---
 
