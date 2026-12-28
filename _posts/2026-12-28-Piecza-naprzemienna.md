@@ -4,7 +4,7 @@ date: 2026-12-28
 lang: pl
 tag: prawo-rodzinne
 summary: "Podstawowy warunek przyznania przez sąd pieczy naprzemiennej"
-lang_alt: 
+lang_alt: /en/aktualnosci/2026/12/28/alternating-residence-when-is-it-possible/
 ---
 
 **Przepisy Kodeksu rodzinnego i opiekuńczego nadal nie regulują wprost**
