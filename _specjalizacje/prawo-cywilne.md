@@ -19,10 +19,9 @@ faq:
     zadośćuczynienia lub wpłaty na cele społeczne."
 
   - q: "Czy mogę odstąpić od umowy, gdy zakupiony przeze mnie towar jest wadliwy?"
-    a: "Konsument (tj. osoba niebędąca przedsiębiorcą) nabywająca towar jest szeroko chroniona w ramach tzw. rękojmi.
-    Uprawnienia w jej ramach pozwalają żądać obniżenia ceny, naprawienia lub wymiany rzeczy sprzedanej, a w niektórych
-    sytuacjach, także odstąpienia od umowy i żądania zwrotu ceny (w zamian za zwrot zakupionego towaru). Prawidłowe
-    skorzystanie z tych uprawnień może jednak nie zawsze być proste, dlatego warto skonsultować się z prawnikiem."
+    a: "Tak, w określonych sytuacjach. Konsumenta przy zakupie towaru chronią przepisy o braku zgodności towaru z umową
+    (Ustawa o prawach konsumenta). Co do zasady można najpierw żądać naprawy lub wymiany, a gdy to nie pomoże albo wada
+    jest istotna, obniżenia ceny lub odstąpienia od umowy."
 
   - q: "Czy wynajmujący może wymienić zamki w lokalu, gdy przestanę płacić czynsz?"
     a: "Regularne płacenie czynszu jest obowiązkiem najemcy, tak jak obowiązkiem wynajmującego jest udostępnianie lokalu.
