@@ -3,7 +3,7 @@ title: "Zapis na sąd polubowny"
 date: 2026-12-31
 lang: pl
 tag: prawo-cywilne
-lang_alt: 
+lang_alt: /en/aktualnosci/2026/12/31/arbitration-clause/
 summary: "Sposób pozasądowego rozwiązania sporu, a jednocześnie pułapka procesowa"
 ---
 
