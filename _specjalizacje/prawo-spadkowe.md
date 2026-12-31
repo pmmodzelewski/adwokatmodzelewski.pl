@@ -15,7 +15,7 @@ faq:
   - q: "Czym jest wydziedziczenie?"
     a: "Wbrew powszechnemu rozumieniu, wydziedziczenie nie oznacza jedynie nieuwzględnienia kogoś w testamencie. Skuteczne wydziedziczenie
     oznacza pozbawienie danej osoby prawa do zachowku (którego w normalnych warunkach mogłaby się domagać), idzie więc dalej niż tylko
-    niewskazanie danej osoby jako spadkobiercy. Wydziedziczenie wymaga testamentu w formie aktu notarialnego, a także określonych
+    niewskazanie danej osoby jako spadkobiercy. Wydziedziczenie wymaga ważnego testamentu , a także określonych
     okoliczności faktycznych."
 
   - q: "Kto może domagać się zachowku?"
@@ -26,7 +26,7 @@ faq:
 
   - q: "Czym jest dobrodziejstwo inwentarza?"
     a: "Przyjęcie spadku z dobrodziejstwem inwentarza oznacza ograniczenie odpowiedzialności za zobowiązania spadkowe
-    do wartości odziedziczonych aktywów. W praktyce powoduje to, że spadkodawca nigdy nie będzie stratny przyjmując w ten sposób
+    do wartości odziedziczonych aktywów. W praktyce powoduje to, że spadkobierca nigdy nie będzie stratny przyjmując w ten sposób
     spadek. Nawet jeśli długi spadkowe były wyższe niż wartość tego, co odziedziczono, odpowiedzialność będzie
     odpowiednio ograniczona. Praktyczne korzystanie z dobrodziejstwa inwentarza w celu ochrony przed wierzycielami
     wymaga jednak dokładnego rozumienia przepisów i sytuacji prawnej."
