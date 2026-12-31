@@ -25,7 +25,7 @@ wyrok sądu polubownego ma charakter wiążący i może zastępować rozstrzygni
 Aby zapis na sąd polubowny wiązał strony, musi on spełniać szereg wymogów. Przede wszystkim,
 umowa w tym zakresie musi być sporządzona na piśmie. Musi on wskazywać przedmiot sporu
 lub stosunek prawny, z którego spór ma być rozstrzygany polubownie. Sprawa ta musi cechować
-się tzw. zdartością arbitrażową, tj. dotyczyć praw majątkowych, ew. praw niemajątkowych,
+się tzw. zdatością arbitrażową, tj. dotyczyć praw majątkowych, ew. praw niemajątkowych,
 które mogą być przedmiotem ugody przed sądem. Zapis na sąd polubowny może być zawarty
 w umowie spółki.
 
