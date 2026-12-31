@@ -9,7 +9,7 @@ lang_alt: /en/specjalizacje/labour-law/
 faq:
   - q: "Jakiego odszkodowania mogę żądać w razie niezgodnego z prawem rozwiązania umowy o pracę?"
     a: "Można domagać się odszkodowania w wysokości maksymalnie wynagrodzenia za trzy miesiące,
-    jednak nie więcej niż wynagrodzenie za okres wypowiedzenia."
+    jednak nie mniej niż wynagrodzenie za okres wypowiedzenia."
 
   - q: "Czy to, że otrzymuję niższe wynagrodzenie niż kolega lub koleżanka to dyskryminacja?"
     a: "Na to pytanie nie sposób jest jednoznacznie odpowiedzieć. Nierówne traktowanie może być
@@ -18,7 +18,7 @@ faq:
     jest to dopuszczalne."
 
   - q: "Czy mogę zostać zwolniona gdy jestem w ciąży?"
-    a: "Kobiety przebywające na zwolnieniu lekarskim w związku z ciążą są chronione przed zwolnieniem za wypowiedzeniem.
+    a: "Kobiety przebywające w ciąży są chronione przed zwolnieniem za wypowiedzeniem.
     Dodatkowo, gdyby pracodawca złamał ten zakaz, dysponują one dodatkową ochroną i uprawnieniami. Co istotne,
     ciąża może być podstawą do cofnięcia skutków oświadczenia o rozwiązaniu umowy za porozumieniem stron, jeśli
     pracownica dowiedziała się o swoim stanie już po jego podpisaniu (a w chwili zawierania porozumienia była już w ciąży)."
